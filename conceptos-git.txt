@@ -1,0 +1,10 @@
+Conceptos de Git - Semana 3
+
+Repositorio:
+Es un espacio digital donde se almacenan todos los archivos de un proyecto junto con el historial completo de sus modificaciones. Permite mantener el trabajo organizado y accesible para otros colaboradores.
+
+Commit:
+Es una captura o "foto" del estado actual de los archivos en un momento específico. Cada commit genera un identificador único que permite regresar a esa versión exacta si algo falla en el futuro.
+
+Push:
+Es la acción de enviar los cambios registrados localmente hacia un servidor remoto, como GitHub. Esto asegura que el código esté respaldado en la nube y disponible para el resto del equipo.
